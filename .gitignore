@@ -3,6 +3,9 @@ sujet-tp1_files/
 *.pdf 
 *.html
 .quarto/
+*.gpkg
+cache/
+*.parquet
 
 data/
 
